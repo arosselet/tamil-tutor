@@ -10560,5 +10560,15 @@
     "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-11-28T14-52.mp3",
     "memo_script": "என்ன, ரூம் நல்லா இருக்கா?",
     "mp3": "published_audio/knocks/knock_2026-11-28T14-52.mp3"
+  },
+  {
+    "date": "2026-11-28",
+    "timestamp": "2026-11-28T21:59:18.222171+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: three unanswered",
+    "rationale": "Three reaches unanswered across three days; giving Saturday evening space and re-checking Sunday morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-11-29T13:29:18.222171+00:00"
   }
 ]
