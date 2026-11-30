@@ -10580,5 +10580,15 @@
     "rationale": "Three unanswered reaches across all active threads; giving him space on Sunday afternoon and re-evaluating in the evening window.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-11-30T00:17:32.988517+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T01:44:52.819516+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Three unanswered reaches in a row and sixteen minutes left in the evening window; give him space tonight and check back in the morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-11-30T12:44:52.819516+00:00"
   }
 ]
