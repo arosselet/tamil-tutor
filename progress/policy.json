@@ -3,16 +3,16 @@
   "history": [],
   "proposals": [],
   "digest": {
-    "at": "2026-11-23",
+    "at": "2026-11-30",
     "window_days": 28,
     "reaches": 24,
-    "return_per_reach": 0.542,
-    "learning_per_reach": 0.042,
+    "return_per_reach": 0.417,
+    "learning_per_reach": 0.0,
     "lines": [
-      "Return per reach: 54% of 24 reaches over 28d were followed by contact within 2d · learning per reach: 0.04 (target tested right within 7d) · 7 slips logged.",
-      "By kind of reach: text 55% (11) · eavesdrop 44% (9) · 4 more in groups under 8.",
-      "By time of day: evening 62% (8) · afternoon 44% (9) · 7 more in groups under 8.",
-      "Weekend vs weekday: weekday 55% (22) · 2 more in groups under 8."
+      "Return per reach: 42% of 24 reaches over 28d were followed by contact within 2d · learning per reach: 0.00 (target tested right within 7d) · 5 slips logged.",
+      "By kind of reach: text 46% (13) · eavesdrop 33% (9) · 2 more in groups under 8.",
+      "By time of day: afternoon 42% (12) · 12 more in groups under 8.",
+      "Weekend vs weekday: weekday 43% (21) · 3 more in groups under 8."
     ]
   }
 }
