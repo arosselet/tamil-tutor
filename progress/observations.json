@@ -27911,5 +27911,17 @@
     "medium": "audio",
     "source": "soak_2026-11-27_1435",
     "note": ""
+  },
+  {
+    "id": "d94b4f8b8a5c",
+    "at": "2026-11-30T23:52:54Z",
+    "word": "இன்னும் கொஞ்சம் சாப்பிடுங்க",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-11-30T23:51:56.011537+00:00",
+    "note": ""
   }
 ]

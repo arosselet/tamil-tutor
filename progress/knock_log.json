@@ -10590,5 +10590,24 @@
     "rationale": "Three unanswered reaches in a row and sixteen minutes left in the evening window; give him space tonight and check back in the morning.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-11-30T12:44:52.819516+00:00"
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T23:51:56.011537+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: dinner press",
+    "rationale": "Three quiet days on production asks, so switch modalities to an eavesdrop tape catching Athai's classic dinner-table line.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-01T13:51:56.011537+00:00",
+    "body": "Athai's on the phone while dinner's being served — hear what she keeps pressing on everyone at the table 🎧",
+    "body_script": "Athai's on the phone while dinner's being served — hear what she keeps pressing on everyone at the table 🎧",
+    "expected_target": "இன்னும் கொஞ்சம் சாப்பிடுங்க",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-11-30T23-51.mp3",
+    "memo_script": "ஆமாங்க அக்கா, பாட்டிக்கு இப்பதான் சாப்பாடு வச்சேன். மாமாவும் இப்பதான் வெளிய போயிட்டு வந்தாரு, ரொம்ப அலைச்சல்னு படுத்துட்டாரு. கார்த்தி இன்னும் வரல, அந்த பழைய வண்டி வேற வழியில நின்னுடுச்சாம்.\n\nஇங்க பாருங்க, நைட்டுக்கு சுடச்சுட ரசமும் பொரியலும் பண்ணியிருக்கேன். ஆமா ஆமா, எல்லாரும் உக்காந்து சாப்பிட வேண்டியதுதான்.\n\nஇருங்க ஒரு நிமிஷம் அக்கா. இன்னும் கொஞ்சம் சாப்பிடுங்க, தட்டுல ஒன்னுமே இல்ல பாருங்க! சாம்பார் இன்னும் கொஞ்சம் ஊத்தவா? வெட்கப்படாம எடுத்துக்கோங்க.\n\nஹலோ, அக்கா... ஆமாங்க, நான் அப்புறமா கூப்பிடறேன். இங்க பரிமாறிட்டு ஒரு பத்து நிமிஷத்துல கூப்பிடறேன், சரிங்களா? சரி சரி, வச்சுடறேன்.",
+    "mp3": "published_audio/knocks/knock_2026-11-30T23-51.mp3"
   }
 ]

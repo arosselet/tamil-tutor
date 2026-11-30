@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Monday 2026-11-30
+
+**18:51 · Anna** 🎧  ·  eavesdrop / overheard: dinner press
+> Athai's on the phone while dinner's being served — hear what she keeps pressing on everyone at the table 🎧
+
+
 ## Saturday 2026-11-28
 
 **09:52 · Anna** 🎧  ·  fielding / fielding: irukku
