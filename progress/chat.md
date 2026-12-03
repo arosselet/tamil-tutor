@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Thursday 2026-12-03
+
+**10:29 · Anna**  ·  text / map: dec wk 1
+> December, week 1: working cousins and in-laws. In play on tape: Naama (we, with you in it) 🗺️
+
+
 ## Monday 2026-11-30
 
 **18:51 · Anna** 🎧  ·  eavesdrop / overheard: dinner press
