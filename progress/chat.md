@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Friday 2026-12-04
+
+**12:37 · Anna**  ·  text / line check
+> Line check: nothing from your phone has reached Anna since 2026-11-25. If you tapped or replied, the reply token has expired (HA doc, section 10).
+
+
 ## Thursday 2026-12-03
 
 **10:29 · Anna**  ·  text / map: dec wk 1
