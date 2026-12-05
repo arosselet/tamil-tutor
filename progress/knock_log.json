@@ -10671,5 +10671,15 @@
     "rationale": "Seven unanswered reaches with only [arc] on the board, following an eavesdrop already sent for 12-05; holding silence to avoid pestering.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-05T23:39:37.848066+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T23:41:43.212506+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Only [arc] is active and the last reach was an eavesdrop; resting overnight through the unanswered run.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-06T13:41:43.212506+00:00"
   }
 ]
