@@ -28535,5 +28535,17 @@
     "medium": "audio",
     "source": "rotation_machines_2026-12-04_1737",
     "note": ""
+  },
+  {
+    "id": "1e951dc15659",
+    "at": "2026-12-05T00:28:40Z",
+    "word": "சும்மா சொல்றாங்க",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-05T00:27:35.746281+00:00",
+    "note": ""
   }
 ]

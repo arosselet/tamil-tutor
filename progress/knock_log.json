@@ -10642,5 +10642,24 @@
     "stance": "give",
     "thread": "",
     "target_revealed": true
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T00:27:35.746281+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: summa solraanga",
+    "rationale": "Overheard tape overdue by 4d; Athai's phone gossip weaves in the ear-only dismissal target cleanly without pressing him for production.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-05T12:27:35.746281+00:00",
+    "body": "Athai's on the phone about Karthi's office stories — catch whether she actually believes them 🎧",
+    "body_script": "Athai's on the phone about Karthi's office stories — catch whether she actually believes them 🎧",
+    "expected_target": "சும்மா சொல்றாங்க",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-05T00-27.mp3",
+    "memo_script": "ஆமாங்க... கார்த்தி காலையில இருந்து ஒரே பேச்சு. அவங்க ஆபீஸ்ல எல்லாரும் புது வண்டி வாங்கிட்டாங்களாம்! இவனும் மாமாகிட்ட புது வண்டி கேக்க பாக்குறான். நான் கேட்டேன், 'உன் ஆபீஸ்ல யாருடா வாங்குனா?'ன்னு. இவன் என்னவோ பெரிய கதை சொல்றான். நான் சொன்னேன், 'அதெல்லாம் சும்மா சொல்றாங்க, நீ முதல்ல உன் வேலைய பாரு'ன்னு.\n\nமாமா வேற வந்து கேட்டாரு, கார்த்தி என்ன சொல்லிட்டு இருக்கான்னு. நான் அதையே தான் சொன்னேன். இவன் கூட வேலை பாக்குறவங்க சும்மா சொல்றாங்க, இவன் அதை நம்பிட்டு இங்க வந்து மாமாகிட்ட நிக்கிறான். இன்னும் அந்த பழைய ஸ்கூட்டருக்கே காசு குடுக்கல, இதுல புதுசா?\n\nசரிங்க, நீங்க என்ன பண்றீங்க? இங்க பாட்டிக்கு சுடு தண்ணி வைக்கணும். நான் அப்புறமா கூப்பிடறேன்.",
+    "mp3": "published_audio/knocks/knock_2026-12-05T00-27.mp3"
   }
 ]

@@ -9,6 +9,9 @@ Newest day first. **Derived file — edits here are overwritten.**
 **12:37 · Anna**  ·  text / line check
 > Line check: nothing from your phone has reached Anna since 2026-11-25. If you tapped or replied, the reply token has expired (HA doc, section 10).
 
+**19:27 · Anna** 🎧  ·  eavesdrop / overheard: summa solraanga
+> Athai's on the phone about Karthi's office stories — catch whether she actually believes them 🎧
+
 
 ## Thursday 2026-12-03
 
