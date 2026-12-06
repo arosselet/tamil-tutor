@@ -10682,5 +10682,15 @@
     "rationale": "Only [arc] is active and the last reach was an eavesdrop; resting overnight through the unanswered run.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-06T13:41:43.212506+00:00"
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T14:59:33.291216+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Seven unanswered reaches and the last reach was already an overheard tape on [arc]; resting to honor variety and not crowd him.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-06T18:59:33.291216+00:00"
   }
 ]
