@@ -28547,5 +28547,17 @@
     "medium": "audio",
     "source": "knock:2026-12-05T00:27:35.746281+00:00",
     "note": ""
+  },
+  {
+    "id": "67a81a57f92b",
+    "at": "2026-12-07T14:38:29Z",
+    "word": "விட்டுடு",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-07T14:36:54.364631+00:00",
+    "note": ""
   }
 ]

@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Monday 2026-12-07
+
+**09:36 · Anna** 🎧  ·  eavesdrop / overheard: vittudu
+> Athai's on the phone about Karthi arguing with Mama — catch her advice before he walked out 🎧
+
+
 ## Friday 2026-12-04
 
 **12:37 · Anna**  ·  text / line check
