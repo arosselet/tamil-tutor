@@ -2891,7 +2891,7 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 4,
     "reps": 1,
@@ -2907,7 +2907,7 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 2,
     "reps": 1,
@@ -2923,7 +2923,7 @@
       70,
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 4,
     "reps": 1,
@@ -2979,7 +2979,7 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 2,
     "register": "social",
@@ -2993,7 +2993,7 @@
     "seen_in": [
       65
     ],
-    "last_surfaced": "2026-10-15",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "reps": 3,
     "exposures": 1,
@@ -3401,9 +3401,9 @@
       88,
       89
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
-    "exposures": 4,
+    "exposures": 5,
     "register": "antifreeze",
     "reps": 2,
     "taught_on": "2026-08-10",
@@ -3551,7 +3551,7 @@
       82,
       86
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 1,
     "register": "social",
@@ -3568,7 +3568,7 @@
       81,
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "reps": 1,
     "exposures": 2,
@@ -3671,7 +3671,7 @@
     "seen_in": [
       88
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 3,
     "register": "social",
@@ -3846,7 +3846,7 @@
       60,
       86
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-08",
     "direction": "fire",
     "exposures": 3,
     "register": "social",

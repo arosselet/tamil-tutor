@@ -508,5 +508,20 @@
     "source": "knock:2026-11-26T22:44:09.313012+00:00",
     "queued_at": "2026-11-26T22:45:22",
     "status": "pending"
+  },
+  {
+    "id": "4f397250bd",
+    "form": "மேல அவர்கிட்ட சொல்லுங்க, நல்லா இருங்கன்னு.",
+    "en": "",
+    "unattested": [
+      "அவர்கிட்ட",
+      "இருங்கன்னு"
+    ],
+    "where": "line",
+    "reason": "wrong: மேல here is miscalque for 'also'; should be மேலும்/அதுக்கு மேல or just dropped, not மேல அவர்கிட்ட",
+    "lane": "rotation",
+    "source": "rotation_room_2026-12-08_1506",
+    "queued_at": "2026-12-08T15:11:10",
+    "status": "pending"
   }
 ]
