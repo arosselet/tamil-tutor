@@ -10732,5 +10732,15 @@
     "rationale": "Eight unanswered reaches and no live word threads; giving the phone space rather than forcing another overheard tape or an unchanged map.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-08T21:05:31.877648+00:00"
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T01:34:22.088564+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: late evening",
+    "rationale": "Late evening at 20:34 with an 8-reach quiet run; holding off until morning window.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-09T14:04:22.088564+00:00"
   }
 ]
