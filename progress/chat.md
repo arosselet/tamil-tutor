@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Thursday 2026-12-10
+
+**16:44 · Anna**  ·  text / map: dec wk 2
+> December, week 2: upstairs room with Paati and the kids. In play: naama (we, you included) 🗺️
+
+
 ## Monday 2026-12-07
 
 **09:36 · Anna** 🎧  ·  eavesdrop / overheard: vittudu

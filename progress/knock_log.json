@@ -10742,5 +10742,21 @@
     "rationale": "Late evening at 20:34 with an 8-reach quiet run; holding off until morning window.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-09T14:04:22.088564+00:00"
+  },
+  {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T21:44:56.323276+00:00",
+    "acted": true,
+    "modality": "text",
+    "move": "map: dec wk 2",
+    "rationale": "79h since last reach; switching off [arc] after two quiet eavesdrops to give the week 2 map with zero ask.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-11T15:44:56.323276+00:00",
+    "body": "December, week 2: upstairs room with Paati and the kids. In play: naama (we, you included) 🗺️",
+    "body_script": "December, week 2: upstairs room with Paati and the kids. In play: நாம (we, you included) 🗺️",
+    "expected_target": "",
+    "stance": "give",
+    "thread": "map",
+    "target_revealed": true
   }
 ]
