@@ -2657,9 +2657,9 @@
     "recognition": "untested",
     "production": "hinted",
     "seen_in": [],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-10",
     "direction": "fire",
-    "exposures": 4,
+    "exposures": 5,
     "register": "gossip",
     "taught_on": "2026-10-15",
     "reps": 1
@@ -2678,9 +2678,9 @@
     "recognition": "untested",
     "production": "none",
     "seen_in": [],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-10",
     "direction": "fire",
-    "exposures": 7,
+    "exposures": 8,
     "register": "gossip",
     "taught_on": "2026-10-15"
   },
@@ -2711,9 +2711,9 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-11-27",
+    "last_surfaced": "2026-12-10",
     "direction": "fire",
-    "exposures": 6,
+    "exposures": 7,
     "register": "gossip",
     "taught_on": "2026-10-15"
   },
@@ -3295,9 +3295,9 @@
     "recognition": "untested",
     "production": "hinted",
     "seen_in": [],
-    "last_surfaced": "2026-11-13",
+    "last_surfaced": "2026-12-10",
     "direction": "fire",
-    "exposures": 3,
+    "exposures": 4,
     "register": "faq",
     "taught_on": "2026-09-25",
     "heard_times": 1,
@@ -3551,9 +3551,9 @@
       82,
       86
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-10",
     "direction": "fire",
-    "exposures": 1,
+    "exposures": 2,
     "register": "social",
     "taught_on": "2026-08-05",
     "reps": 1,
@@ -3796,8 +3796,8 @@
     "seen_in": [
       57
     ],
-    "last_surfaced": "2026-11-11",
-    "exposures": 1,
+    "last_surfaced": "2026-12-10",
+    "exposures": 2,
     "reps": 1,
     "taught_on": "2026-07-09"
   },
@@ -5687,9 +5687,9 @@
     "seen_in": [
       99
     ],
-    "last_surfaced": "2026-11-24",
+    "last_surfaced": "2026-12-10",
     "taught_on": "2026-11-11",
-    "exposures": 2,
+    "exposures": 3,
     "heard_times": 1
   },
   "இன்னைக்கு வர முடியாது": {
@@ -5699,9 +5699,9 @@
     "seen_in": [
       99
     ],
-    "last_surfaced": "2026-11-24",
+    "last_surfaced": "2026-12-10",
     "taught_on": "2026-11-11",
-    "exposures": 2,
+    "exposures": 3,
     "heard_times": 1
   }
 }

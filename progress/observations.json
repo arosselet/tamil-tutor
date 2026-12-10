@@ -28679,5 +28679,101 @@
     "medium": "audio",
     "source": "rotation_room_2026-12-08_1506",
     "note": ""
+  },
+  {
+    "id": "976e6b22d95a",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "எனக்கு ஒன்னும் தெரியாது",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "a3a5af72cbd2",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "அது உண்மையா?",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "0c129d19cc9b",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "யாருக்கு தெரியும்?",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "79efcd3c9d99",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "அப்புறம் பார்க்கலாம்",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "9007046fa43a",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "கனடாவுல இருக்கோம்",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "5a9c964b850a",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "நான் பாத்துக்கிறேன்",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "771109fc0024",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "இன்னைக்கு வர முடியாது",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
+  },
+  {
+    "id": "508f5f2742ba",
+    "at": "2026-12-10T21:46:10Z",
+    "word": "அட்டா",
+    "channel": "drill",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "drill_2026-12-10_2146",
+    "note": ""
   }
 ]
