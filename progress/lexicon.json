@@ -2657,9 +2657,9 @@
     "recognition": "untested",
     "production": "hinted",
     "seen_in": [],
-    "last_surfaced": "2026-12-10",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 5,
+    "exposures": 6,
     "register": "gossip",
     "taught_on": "2026-10-15",
     "reps": 1
@@ -2678,9 +2678,9 @@
     "recognition": "untested",
     "production": "none",
     "seen_in": [],
-    "last_surfaced": "2026-12-10",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 8,
+    "exposures": 9,
     "register": "gossip",
     "taught_on": "2026-10-15"
   },
@@ -2711,9 +2711,9 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-12-10",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 7,
+    "exposures": 8,
     "register": "gossip",
     "taught_on": "2026-10-15"
   },
@@ -2745,9 +2745,9 @@
       83,
       84
     ],
-    "last_surfaced": "2026-12-07",
+    "last_surfaced": "2026-12-12",
     "direction": "catch",
-    "exposures": 1,
+    "exposures": 2,
     "reps": 2,
     "register": "gossip",
     "taught_on": "2026-08-05",
@@ -2891,9 +2891,9 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 4,
+    "exposures": 5,
     "reps": 1,
     "register": "social",
     "heard_on": "2026-08-10",
@@ -2907,9 +2907,9 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 2,
+    "exposures": 3,
     "reps": 1,
     "register": "social",
     "taught_on": null
@@ -2923,9 +2923,9 @@
       70,
       82
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 4,
+    "exposures": 5,
     "reps": 1,
     "register": "social",
     "heard_on": "2026-08-10",
@@ -2979,9 +2979,9 @@
     "seen_in": [
       82
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 2,
+    "exposures": 3,
     "register": "social",
     "taught_on": null
   },
@@ -2993,10 +2993,10 @@
     "seen_in": [
       65
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
     "reps": 3,
-    "exposures": 1,
+    "exposures": 2,
     "register": "social",
     "taught_on": "2026-07-17",
     "heard_on": "2026-08-10"
@@ -3295,9 +3295,9 @@
     "recognition": "untested",
     "production": "hinted",
     "seen_in": [],
-    "last_surfaced": "2026-12-10",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 4,
+    "exposures": 5,
     "register": "faq",
     "taught_on": "2026-09-25",
     "heard_times": 1,
@@ -3401,9 +3401,9 @@
       88,
       89
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 5,
+    "exposures": 6,
     "register": "antifreeze",
     "reps": 2,
     "taught_on": "2026-08-10",
@@ -3551,9 +3551,9 @@
       82,
       86
     ],
-    "last_surfaced": "2026-12-10",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 2,
+    "exposures": 3,
     "register": "social",
     "taught_on": "2026-08-05",
     "reps": 1,
@@ -3568,10 +3568,10 @@
       81,
       82
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
     "reps": 1,
-    "exposures": 2,
+    "exposures": 3,
     "register": "social",
     "taught_on": null
   },
@@ -3671,9 +3671,9 @@
     "seen_in": [
       88
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 3,
+    "exposures": 4,
     "register": "social",
     "taught_on": "2026-08-14",
     "reps": 1,
@@ -3846,9 +3846,9 @@
       60,
       86
     ],
-    "last_surfaced": "2026-12-08",
+    "last_surfaced": "2026-12-12",
     "direction": "fire",
-    "exposures": 3,
+    "exposures": 4,
     "register": "social",
     "taught_on": "2026-07-13",
     "reps": 1,
