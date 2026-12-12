@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Saturday 2026-12-12
+
+**15:20 · Anna** 🎧  ·  eavesdrop / overheard: alaichal
+> Athai's on the phone about Karthi's scooter repairs — catch why she thinks it's not worth the hassle 🎧
+
+
 ## Thursday 2026-12-10
 
 **16:44 · Anna**  ·  text / map: dec wk 2

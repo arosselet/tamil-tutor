@@ -28775,5 +28775,17 @@
     "medium": "audio",
     "source": "drill_2026-12-10_2146",
     "note": ""
+  },
+  {
+    "id": "6802bf3cff43",
+    "at": "2026-12-12T20:20:36Z",
+    "word": "அலைச்சல்",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-12T20:20:00.746765+00:00",
+    "note": ""
   }
 ]
