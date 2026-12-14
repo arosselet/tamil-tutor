@@ -10777,5 +10777,15 @@
     "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-12T20-20.mp3",
     "memo_script": "ஹலோ, அக்கா... ஆமா, கார்த்தி பத்திதான் பேசுறேன். காலையிலயே கிளம்பி போயிட்டான் பாரு.\n\nஅந்த பழைய ஸ்கூட்டர் வச்சிகிட்டு என்ன பண்றதுன்னே தெரியல. நேத்து ஒரு மெக்கானிக் கிட்ட விட்டான், இன்னைக்கு இன்னொரு எடத்துக்கு போறான். காசு வேற தண்ணியா போகுது.\n\nஅவன்கிட்ட சொன்னேன்... புது வண்டி எடுக்கறதுன்னா எடு, இல்லன்னா சும்மா இரு-ன்னு. இந்த சின்ன விஷயத்துக்கு இவ்ளோ அலைச்சல் தேவையா சொல்லு? வீட்ல மாமாவும் காலையிலயே கத்திட்டு போறாரு.\n\nசரி சரி, சாயங்காலம் என்ன ஆச்சுன்னு பாப்போம். நீ அப்புறமா கூப்பிடு, வச்சிடறேன்.",
     "mp3": "published_audio/knocks/knock_2026-12-12T20-20.mp3"
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T00:31:51.644737+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Last push was an overheard on arc with no response, and arc is the only thread live; resting tonight to avoid shape repetition.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-14T14:01:51.644737+00:00"
   }
 ]
