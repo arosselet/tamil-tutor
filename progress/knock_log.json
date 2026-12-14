@@ -10788,5 +10788,15 @@
     "rationale": "Last push was an overheard on arc with no response, and arc is the only thread live; resting tonight to avoid shape repetition.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-14T14:01:51.644737+00:00"
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T15:07:32.185757+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Ten unanswered reaches and no active word threads in play; resting to avoid piling onto silence.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-14T21:07:32.185757+00:00"
   }
 ]
