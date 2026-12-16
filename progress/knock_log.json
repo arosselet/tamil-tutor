@@ -10814,5 +10814,24 @@
     "stance": "give",
     "thread": "map",
     "target_revealed": false
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T23:41:39.055867+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: innum konjam",
+    "rationale": "Four days since last eavesdrop; Athai on the evening phone weaves in ear-only innum konjam saapidunga.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-17T13:41:39.055867+00:00",
+    "body": "Athai's on the phone about dinner chaos — catch who she's trying to feed more 🎧",
+    "body_script": "Athai's on the phone about dinner chaos — catch who she's trying to feed more 🎧",
+    "expected_target": "இன்னும் கொஞ்சம் சாப்பிடுங்க",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-16T23-41.mp3",
+    "memo_script": "ஆமா அக்கா, பாட்டி இப்பதான் சாப்பிட உட்கார்ந்தாங்க. காலையில இருந்து வீட்ல ஒரே வேலை. கார்த்தி வேற வண்டிய எடுத்துட்டு எங்கயோ போயிட்டான், இன்னும் ஆளையே காணோம். மாமா அதுக்குத்தான் கத்திட்டு இருந்தாரு.\n\nநேத்து நைட்டும் இதேதான். இங்க யாருமே நேரத்துக்கு சாப்பிடுறது இல்ல. இருங்க ஒரு நிமிஷம், பாட்டி தட்டுல சாதம் தீந்து போச்சு... பாட்டி, இன்னும் கொஞ்சம் சாப்பிடுங்க! என்ன, குழம்பு பத்தலையா? இருங்க, கொண்டு வரேன்.\n\nஆமா அக்கா, அப்புறம் கேளுங்க. தீபாவும் ரவியும் மொட்டை மாடில விளையாடிட்டு இருக்காங்க. பிரியா அவங்கள கூப்பிட போயிருக்கா. இன்னைக்கு ராத்திரிக்குள்ள எல்லாம் சரியா வந்தா சரிதான்.",
+    "mp3": "published_audio/knocks/knock_2026-12-16T23-41.mp3"
   }
 ]

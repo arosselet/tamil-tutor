@@ -9,6 +9,9 @@ Newest day first. **Derived file — edits here are overwritten.**
 **12:43 · Anna**  ·  text / map: dec wk 3
 > December, week 3: cousins and in-laws. In play: Naama (we, including you) 🗺️
 
+**18:41 · Anna** 🎧  ·  eavesdrop / overheard: innum konjam
+> Athai's on the phone about dinner chaos — catch who she's trying to feed more 🎧
+
 
 ## Saturday 2026-12-12
 
