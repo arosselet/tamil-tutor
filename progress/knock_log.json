@@ -10798,5 +10798,21 @@
     "rationale": "Ten unanswered reaches and no active word threads in play; resting to avoid piling onto silence.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-14T21:07:32.185757+00:00"
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T17:43:33.168079+00:00",
+    "acted": true,
+    "modality": "text",
+    "move": "map: dec wk 3",
+    "rationale": "Four days since last reach; switching thread and shape away from eavesdrop to a low-pressure week 3 map headline.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-16T22:43:33.168079+00:00",
+    "body": "December, week 3: cousins and in-laws. In play: Naama (we, including you) 🗺️",
+    "body_script": "December, week 3: cousins and in-laws. In play: நாம (we, including you) 🗺️",
+    "expected_target": "",
+    "stance": "give",
+    "thread": "map",
+    "target_revealed": false
   }
 ]
