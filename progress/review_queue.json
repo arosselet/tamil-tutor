@@ -523,5 +523,17 @@
     "source": "rotation_room_2026-12-08_1506",
     "queued_at": "2026-12-08T15:11:10",
     "status": "pending"
+  },
+  {
+    "id": "6f044f9933",
+    "form": "என்ன சமைக்கிற?",
+    "en": "what are you cooking",
+    "unattested": [],
+    "where": "item",
+    "reason": "wrong: incomplete verb; should be என்ன சமைக்கிறீங்க? or என்ன சமைக்கிறே?",
+    "lane": "rotation",
+    "source": "rotation_inventory_2026-12-16_1744",
+    "queued_at": "2026-12-16T17:48:05",
+    "status": "pending"
   }
 ]
