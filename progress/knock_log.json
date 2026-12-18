@@ -10864,5 +10864,15 @@
     "rationale": "Long quiet stretch with only [arc] active; holding off to avoid stacking unprompted taps.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-18T20:05:11.481635+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T23:16:26.351425+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Twelve unanswered reaches and only [arc] available in threads; holding silence until tomorrow morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-19T13:16:26.351425+00:00"
   }
 ]
