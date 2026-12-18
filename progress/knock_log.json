@@ -10843,5 +10843,15 @@
     "rationale": "Last push was eavesdrop on [arc]; with only [arc] in threads and an extended quiet run, holding off for variety and cooldown.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-17T22:29:56.713375+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T01:07:53.362843+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Extended unanswered run and only arc available late in the evening window; resting until morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-18T13:07:53.362843+00:00"
   }
 ]
