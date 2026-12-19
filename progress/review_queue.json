@@ -535,5 +535,33 @@
     "source": "rotation_inventory_2026-12-16_1744",
     "queued_at": "2026-12-16T17:48:05",
     "status": "pending"
+  },
+  {
+    "id": "d0dde8a32d",
+    "form": "coffee இருக்கான்னு போனோம், ரொம்ப நல்லா இருந்துச்சு",
+    "en": "went checking for coffee, great",
+    "unattested": [
+      "இருக்கான்னு"
+    ],
+    "where": "item",
+    "reason": "wrong: 'இருக்கான்னு' is masculine-personal agreement; for inanimate 'coffee' should be 'இருக்குமான்னு'",
+    "lane": "rotation",
+    "source": "rotation_machines_2026-12-19_1519",
+    "queued_at": "2026-12-19T15:26:02",
+    "status": "pending"
+  },
+  {
+    "id": "5f542cb493",
+    "form": "auto இருக்கான்னு போனோம், ரொம்ப நல்லா இருந்துச்சு",
+    "en": "went checking for auto, great",
+    "unattested": [
+      "இருக்கான்னு"
+    ],
+    "where": "item",
+    "reason": "wrong: 'இருக்கான்னு' wrongly uses masculine-personal form for the vehicle 'auto'; should be 'இருக்குமான்னு'",
+    "lane": "rotation",
+    "source": "rotation_machines_2026-12-19_1519",
+    "queued_at": "2026-12-19T15:26:02",
+    "status": "pending"
   }
 ]
