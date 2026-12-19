@@ -29375,5 +29375,17 @@
     "medium": "audio",
     "source": "knock:2026-12-16T23:41:39.055867+00:00",
     "note": ""
+  },
+  {
+    "id": "45cc19497359",
+    "at": "2026-12-19T15:19:35Z",
+    "word": "சும்மா சொல்றாங்க",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-19T15:18:30.407682+00:00",
+    "note": ""
   }
 ]

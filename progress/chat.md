@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Saturday 2026-12-19
+
+**10:18 · Anna** 🎧  ·  eavesdrop / overheard: summaa solraanga
+> Athai's on the phone about Karthi's big office story — hear why she doesn't buy it 🎧
+
+
 ## Wednesday 2026-12-16
 
 **12:43 · Anna**  ·  text / map: dec wk 3

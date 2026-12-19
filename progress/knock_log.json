@@ -10874,5 +10874,24 @@
     "rationale": "Twelve unanswered reaches and only [arc] available in threads; holding silence until tomorrow morning.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-19T13:16:26.351425+00:00"
+  },
+  {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T15:18:30.407682+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: summaa solraanga",
+    "rationale": "Overheard eavesdrop on [arc] weaving ear-only 'சும்மா சொல்றாங்க' into Athai dissecting Karthi's office claims after 3 days without an audio drop.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-19T21:18:30.407682+00:00",
+    "body": "Athai's on the phone about Karthi's big office story — hear why she doesn't buy it 🎧",
+    "body_script": "Athai's on the phone about Karthi's big office story — hear why she doesn't buy it 🎧",
+    "expected_target": "சும்மா சொல்றாங்க",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-19T15-18.mp3",
+    "memo_script": "ஹலோ, யாரு, சாந்தியா? ஆமா, கார்த்தி இப்பதான் கிளம்பி போனான்.\n\nநேத்து ராத்திரி வந்து என்னென்னவோ சொல்றான். ஆபீஸ்ல அவனுக்கு பெரிய பொறுப்பு குடுக்க போறாங்களாம், அடுத்த மாசம் சம்பளம் ஏத்த போறாங்களாம்.\n\nஅவன் அப்பா கிட்ட சொன்னான், அவரு உடனே நம்பிட்டாரு. ஆனா எனக்கு தெரியாதா? சும்மா சொல்றாங்க! அந்த ஆபீஸ்ல போன மாசம் கூட யாருக்கும் ஒன்னும் குடுக்கல.\n\nஇவன் வேற புதுசா பைக் வாங்கணும்னு நிக்கிறான். நான் கார்த்தி கிட்ட சொல்லிட்டேன், முதல்ல கையில காசு வரட்டும், அப்புறம் பார்க்கலாம்னு.\n\nசரி சரி, மாமா வராரு, நான் அப்புறம் கூப்பிடறேன்.",
+    "mp3": "published_audio/knocks/knock_2026-12-19T15-18.mp3"
   }
 ]
