@@ -10903,5 +10903,15 @@
     "rationale": "Overheard already sent today on [arc] and no other threads are open; holding silence until tomorrow's waking window.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-20T13:11:44.980339+00:00"
+  },
+  {
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T13:59:14.137936+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: variety brake",
+    "rationale": "Only [arc] is active in threads and yesterday was an eavesdrop tape; holding silence to avoid back-to-back duplicate shape.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-20T17:59:14.137936+00:00"
   }
 ]
