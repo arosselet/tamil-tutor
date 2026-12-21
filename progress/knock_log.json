@@ -10924,5 +10924,15 @@
     "rationale": "Only [arc] is on the board and the previous reach was an overheard tape; holding for variety and honoring the quiet stretch.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-21T00:11:39.028645+00:00"
+  },
+  {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T01:45:58.085899+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: variety brake",
+    "rationale": "Window closes in 15 minutes and the only thread is [arc], which was already run as an eavesdrop on the last reach.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-21T13:00:58.085899+00:00"
   }
 ]
