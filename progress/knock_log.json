@@ -10934,5 +10934,15 @@
     "rationale": "Window closes in 15 minutes and the only thread is [arc], which was already run as an eavesdrop on the last reach.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-21T13:00:58.085899+00:00"
+  },
+  {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T18:29:45.809631+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: unanswered run",
+    "rationale": "Thirteen reaches unanswered with only [arc] and an already-sent [map] in threads; holding silence per variety and pacing rails.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-22T00:29:45.809631+00:00"
   }
 ]
