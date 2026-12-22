@@ -29555,5 +29555,113 @@
     "medium": "audio",
     "source": "rotation_machines_2026-12-19_1519",
     "note": ""
+  },
+  {
+    "id": "38b2cd8fc248",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "எப்படி இருக்கீங்க?",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "f258056821d8",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "ரொம்ப நாளாச்சு",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "81b1850d35ac",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "வந்துட்டேன்",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "faf2eb82f8c4",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "நல்லா இருங்க",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "0c49e4d1aa47",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "அப்புறம் பார்க்கலாம்",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "3afe9cc7d957",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "ரொம்ப சந்தோஷம்",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "c6bcccdd1d1f",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "ஃப்ரீயா விடுங்க",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "6cba72d76aef",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "கடைசில பாக்கலாம்",
+    "channel": "rotation",
+    "kind": "taught",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
+  },
+  {
+    "id": "f52d91954103",
+    "at": "2026-12-22T16:31:48Z",
+    "word": "சரி சரி",
+    "channel": "rotation",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "rotation_room_2026-12-22_1625",
+    "note": ""
   }
 ]
