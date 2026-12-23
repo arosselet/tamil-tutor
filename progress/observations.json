@@ -29663,5 +29663,17 @@
     "medium": "audio",
     "source": "rotation_room_2026-12-22_1625",
     "note": ""
+  },
+  {
+    "id": "3b07ec0f7b69",
+    "at": "2026-12-23T16:13:06Z",
+    "word": "அலைச்சல்",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-23T16:12:02.894698+00:00",
+    "note": ""
   }
 ]

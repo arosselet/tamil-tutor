@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Wednesday 2026-12-23
+
+**11:12 · Anna** 🎧  ·  eavesdrop / overheard: alaichal
+> Athai's on the phone about taking Paati to the clinic — hear why she's blaming Mama's bus idea 🎧
+
+
 ## Tuesday 2026-12-22
 
 **11:25 · Anna**  ·  text / map: dec wk 4

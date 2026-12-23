@@ -10980,5 +10980,24 @@
     "rationale": "At 20:55 EST we are right at the 21:00 night cutoff; map already reached him today, let the evening stay quiet until morning.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-23T13:01:05.543795+00:00"
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T16:12:02.894698+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: alaichal",
+    "rationale": "Overdue eavesdrop tick on [arc] weaving ear-only alaichal into Athai's phone call about Paati's clinic errand.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-23T20:42:02.894698+00:00",
+    "body": "Athai's on the phone about taking Paati to the clinic — hear why she's blaming Mama's bus idea 🎧",
+    "body_script": "Athai's on the phone about taking Paati to the clinic — hear why she's blaming Mama's bus idea 🎧",
+    "expected_target": "அலைச்சல்",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-23T16-12.mp3",
+    "memo_script": "ஹலோ, சாந்தி அக்கா, சொல்லுங்க... ஆமா, பாட்டி இப்பதான் வந்து உக்காந்தாங்க. காலையில இருந்து ஒரே அலைச்சல் தான். அந்த டவுன் ஹால் பக்கத்துல இருக்குற ஆஸ்பத்திரிக்கு போயிட்டு வரதுக்குள்ள போதும் போதும்னு ஆயிடுச்சு.\n\nமாமாகிட்ட சொன்னேன், காலையிலேயே ஆட்டோ பிடிச்சு போலாம்னு. அவரு என்னடான்னா பஸ்ல போலாம்னு கூட்டிட்டு போயிட்டாரு. அங்க கூட்டம் பாக்கணுமே... நிக்கவே இடமில்ல. பாட்டிக்கு கால் வலி வேற. மருந்து வாங்கவே ஒரு மணி நேரம் ஆச்சு.\n\nஆமா ஆமா, இப்பதான் கொஞ்சம் காபி குடிச்சிட்டு டிவி முன்னாடி உக்காந்திருக்காங்க. பிரியா உள்ள சமையல் பாத்துக்குறா. சாயங்காலம் கார்த்தி வந்ததும் அந்த ரிப்போர்ட் எல்லாம் எடுத்து வைக்க சொல்லணும். சரிங்க அக்கா, நான் அப்புறம் கூப்பிடுறேன்.",
+    "mp3": "published_audio/knocks/knock_2026-12-23T16-12.mp3"
   }
 ]
