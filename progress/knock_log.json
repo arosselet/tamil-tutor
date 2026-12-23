@@ -10970,5 +10970,15 @@
     "stance": "give",
     "thread": "map",
     "target_revealed": false
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T01:55:05.543795+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: evening quiet",
+    "rationale": "At 20:55 EST we are right at the 21:00 night cutoff; map already reached him today, let the evening stay quiet until morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-23T13:01:05.543795+00:00"
   }
 ]
