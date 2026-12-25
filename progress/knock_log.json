@@ -11020,5 +11020,15 @@
     "rationale": "Only [arc] is active in threads and the previous push was already an overheard tape; holding silence.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-24T22:58:01.608863+00:00"
+  },
+  {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T16:58:35.480634+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: holiday quiet",
+    "rationale": "Christmas midday during an extended quiet streak with only arc available; keeping the line uncrowded.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-25T22:58:35.480634+00:00"
   }
 ]
