@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Saturday 2026-12-26
+
+**10:27 · Anna** 🎧  ·  eavesdrop / overheard: kadaisila paakalaam
+> Athai's on the phone about Priya's shopping trip — catch her verdict on when they'll actually go 🎧
+
+
 ## Wednesday 2026-12-23
 
 **11:12 · Anna** 🎧  ·  eavesdrop / overheard: alaichal

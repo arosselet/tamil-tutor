@@ -11040,5 +11040,24 @@
     "rationale": "Christmas night at 20:58 with the waking window closing in two minutes; silence until morning.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-26T14:58:27.413039+00:00"
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T15:27:31.810628+00:00",
+    "acted": true,
+    "modality": "eavesdrop",
+    "move": "overheard: kadaisila paakalaam",
+    "rationale": "Tugging [arc] with an eavesdrop tape on Priya's shopping plans to ear-test 'கடைசில பாக்கலாம்' in Athai's phone gossip.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-26T20:27:31.810628+00:00",
+    "body": "Athai's on the phone about Priya's shopping trip — catch her verdict on when they'll actually go 🎧",
+    "body_script": "Athai's on the phone about Priya's shopping trip — catch her verdict on when they'll actually go 🎧",
+    "expected_target": "கடைசில பாக்கலாம்",
+    "stance": "ask",
+    "thread": "arc",
+    "target_revealed": false,
+    "audio_url": "https://cdn.jsdelivr.net/gh/arosselet/tamil-tutor@main/published_audio/knocks/knock_2026-12-26T15-27.mp3",
+    "memo_script": "ஆமாங்க, பிரியா காலையிலயிருந்து என்னையே கேட்டுட்டு இருக்கா. டவுனுக்கு போய் துணி எடுக்கணுமாம். மாமா கிட்ட போய் கேட்டா, இப்போ எதுக்கு வீண் அலைச்சல், வெளில ஒரே வெயில்னு சொல்லிட்டாரு.\n\nஇவ கேக்க மாட்டேங்குறா. உடனே கிளம்பணும்னு நிக்கிறா. கார்த்தி வேற வண்டியில பெட்ரோல் இல்லன்னு சொல்லிட்டு கிளம்பிட்டான். பஸ்ல போனா கூட்டம் தாங்காதுன்னு நான் சொல்லிட்டு இருக்கேன்.\n\nநான் என்ன சொன்னேன்னா, இப்போ ஒன்னும் அவசரம் இல்ல. சாயங்காலம் வரைக்கும் பொறுமையா இரு, கடைசில பாக்கலாம்னு சொன்னேன். அதுக்கு மூஞ்ச தூக்கி வச்சிட்டு நிக்கிறா பாருங்க!\n\nசரி சரி, அவள அப்புறம் பாத்துக்கலாம். நீங்க சொல்லுங்க, அங்க எல்லாரும் என்ன பண்றாங்க?",
+    "mp3": "published_audio/knocks/knock_2026-12-26T15-27.mp3"
   }
 ]
