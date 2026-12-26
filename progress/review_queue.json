@@ -563,5 +563,89 @@
     "source": "rotation_machines_2026-12-19_1519",
     "queued_at": "2026-12-19T15:26:02",
     "status": "pending"
+  },
+  {
+    "id": "68df3d4b0b",
+    "form": "இது எவ்ளோ?",
+    "en": "how much is this?",
+    "unattested": [
+      "இது"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
+  },
+  {
+    "id": "19c07d18f8",
+    "form": "station-க்கு போகணும்",
+    "en": "need to go to station",
+    "unattested": [
+      "க்கு"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
+  },
+  {
+    "id": "426e2ba788",
+    "form": "வீட்டுக்கு வந்தோம்",
+    "en": "we came home",
+    "unattested": [
+      "வீட்டுக்கு"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
+  },
+  {
+    "id": "873b91c6f9",
+    "form": "வர்றாங்க-னு சொன்னாங்க",
+    "en": "they said they're coming",
+    "unattested": [
+      "வர்றாங்க"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
+  },
+  {
+    "id": "b45be638e1",
+    "form": "பாத்துக்கோங்க",
+    "en": "take care",
+    "unattested": [
+      "பாத்துக்கோங்க"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
+  },
+  {
+    "id": "839a129e6a",
+    "form": "நான் உக்காரலாமா?",
+    "en": "may I sit?",
+    "unattested": [
+      "உக்காரலாமா"
+    ],
+    "where": "item",
+    "reason": "",
+    "lane": "soak",
+    "source": "soak_2026-12-26_1529",
+    "queued_at": "2026-12-26T15:29:44",
+    "status": "pending"
   }
 ]

@@ -2657,9 +2657,9 @@
     "recognition": "untested",
     "production": "hinted",
     "seen_in": [],
-    "last_surfaced": "2026-12-24",
+    "last_surfaced": "2026-12-26",
     "direction": "fire",
-    "exposures": 7,
+    "exposures": 8,
     "register": "gossip",
     "taught_on": "2026-10-15",
     "reps": 1
@@ -2695,9 +2695,9 @@
       84,
       88
     ],
-    "last_surfaced": "2026-12-19",
+    "last_surfaced": "2026-12-26",
     "direction": "catch",
-    "exposures": 5,
+    "exposures": 6,
     "register": "gossip",
     "heard_on": "2026-08-09",
     "taught_on": "2026-08-05",
@@ -3438,10 +3438,10 @@
       85,
       89
     ],
-    "last_surfaced": "2026-12-22",
+    "last_surfaced": "2026-12-26",
     "direction": "fire",
     "reps": 4,
-    "exposures": 8,
+    "exposures": 9,
     "register": "antifreeze",
     "taught_on": "2026-07-23",
     "heard_on": "2026-08-26"
@@ -4095,10 +4095,10 @@
     "seen_in": [
       64
     ],
-    "last_surfaced": "2026-12-24",
+    "last_surfaced": "2026-12-26",
     "taught_on": "2026-09-21",
     "reps": 1,
-    "exposures": 3
+    "exposures": 4
   },
   "இல்லன்னா": {
     "gloss": "otherwise / if not",
