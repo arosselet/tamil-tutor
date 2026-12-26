@@ -11030,5 +11030,15 @@
     "rationale": "Christmas midday during an extended quiet streak with only arc available; keeping the line uncrowded.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-25T22:58:35.480634+00:00"
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T01:58:27.413039+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: late evening",
+    "rationale": "Christmas night at 20:58 with the waking window closing in two minutes; silence until morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-26T14:58:27.413039+00:00"
   }
 ]
