@@ -11080,5 +11080,15 @@
     "rationale": "Last reach was an eavesdrop on [arc], which is currently the only active thread; holding silence for variety.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2026-12-27T23:14:16.525946+00:00"
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T01:52:53.295041+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: late evening",
+    "rationale": "20:52 EST is right against the 21:00 boundary; holding off until morning.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2026-12-28T13:52:53.295041+00:00"
   }
 ]
