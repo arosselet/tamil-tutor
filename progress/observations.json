@@ -30275,5 +30275,17 @@
     "medium": "audio",
     "source": "rotation_inventory_2026-12-29_1930",
     "note": ""
+  },
+  {
+    "id": "d10c441d1b11",
+    "at": "2026-12-30T16:45:47Z",
+    "word": "இன்னும் கொஞ்சம் சாப்பிடுங்க",
+    "channel": "eavesdrop",
+    "kind": "exposed",
+    "axis": null,
+    "result": null,
+    "medium": "audio",
+    "source": "knock:2026-12-30T16:44:43.930543+00:00",
+    "note": ""
   }
 ]

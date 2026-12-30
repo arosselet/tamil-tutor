@@ -4,6 +4,12 @@ Rendered from `knock_log.json` on every knock, reply, and queue drain.
 Newest day first. **Derived file — edits here are overwritten.**
 
 
+## Wednesday 2026-12-30
+
+**11:44 · Anna** 🎧  ·  eavesdrop / overheard: innum konjam saapidunga
+> Athai's on the phone about Paati skipping lunch — catch what she pleaded with her to do 🎧
+
+
 ## Tuesday 2026-12-29
 
 **14:29 · Anna**  ·  text / map: dec wk 5
