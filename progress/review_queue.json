@@ -647,5 +647,34 @@
     "source": "soak_2026-12-26_1529",
     "queued_at": "2026-12-26T15:29:44",
     "status": "pending"
+  },
+  {
+    "id": "ed64b109dd",
+    "form": "அவங்களே எடுத்துக்கறேன்னு சொன்னாங்க",
+    "en": "said they will take it",
+    "unattested": [
+      "அவங்களே",
+      "எடுத்துக்கறேன்னு"
+    ],
+    "where": "item",
+    "reason": "wrong: subject அவங்களே (they) mismatches first-person verb எடுத்துக்கறேன்; should be எடுத்துக்குவாங்கன்னு/எடுத்துக்கறாங்கன்னு",
+    "lane": "rotation",
+    "source": "rotation_machines_2026-12-31_1921",
+    "queued_at": "2026-12-31T19:26:37",
+    "status": "pending"
+  },
+  {
+    "id": "c039386ef9",
+    "form": "போன்ல குடுங்க",
+    "en": "pass the phone",
+    "unattested": [
+      "போன்ல"
+    ],
+    "where": "item",
+    "reason": "wrong: should be போனை குடுங்க (accusative, 'give the phone'), not போன்ல (locative, 'in the phone')",
+    "lane": "rotation",
+    "source": "rotation_machines_2026-12-31_1921",
+    "queued_at": "2026-12-31T19:26:37",
+    "status": "pending"
   }
 ]
