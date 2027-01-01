@@ -11156,5 +11156,15 @@
     "rationale": "Only [arc] is active in threads, yesterday's reach was already an eavesdrop, and the line has been quiet.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2027-01-01T01:21:20.433292+00:00"
+  },
+  {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T17:52:03.161770+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "rest: variety and quiet",
+    "rationale": "Last push was an eavesdrop tape on [arc]; with only [arc] in THREADS, variety requires silence over back-to-back same shape.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2027-01-01T22:52:03.161770+00:00"
   }
 ]
