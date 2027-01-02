@@ -676,5 +676,27 @@
     "source": "rotation_machines_2026-12-31_1921",
     "queued_at": "2026-12-31T19:26:37",
     "status": "pending"
+  },
+  {
+    "id": "6d792325cf",
+    "form": "வீட்ல மாமா வேற காத்துட்டு இருக்காரு. ஒரு சின்ன வேலைக்கு இவ்வளவு அலைச்சல் தேவையா சொல்லுங்க? போன் பண்ணா எடுக்கவே மாட்டான்.",
+    "en": "",
+    "unattested": [
+      "வீட்ல",
+      "காத்துட்டு",
+      "இருக்காரு",
+      "வேலைக்கு",
+      "இவ்வளவு",
+      "தேவையா",
+      "பண்ணா",
+      "எடுக்கவே",
+      "மாட்டான்"
+    ],
+    "where": "memo_script",
+    "reason": "wrong: register mismatch: மாமா is addressed respectfully with இருக்காரு but then மாட்டான் (disrespectful) is used for the same person; should be மாட்டாரு",
+    "lane": "knock",
+    "source": "knock:2027-01-02T17:46:22.329175+00:00",
+    "queued_at": "2027-01-02T17:46:59",
+    "status": "pending"
   }
 ]

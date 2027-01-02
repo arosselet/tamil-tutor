@@ -11176,5 +11176,15 @@
     "rationale": "Only [arc] is active in threads and the previous push was an overheard tape; holding silence for variety.",
     "decide_model": "google/gemini-3.8-flash",
     "next_check": "2027-01-02T13:06:06.636226+00:00"
+  },
+  {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T17:46:22.329175+00:00",
+    "acted": false,
+    "modality": "silence",
+    "move": "overheard: alaichal",
+    "rationale": "held by the judge seat (1 line(s)): 3 days since last eavesdrop; tugging household arc with Athai complaining about Karthi's scooter runaround to ear-test அலைச்சல்.",
+    "decide_model": "google/gemini-3.8-flash",
+    "next_check": "2027-01-02T23:46:22.329175+00:00"
   }
 ]
